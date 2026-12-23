@@ -2,7 +2,7 @@
 
 **Webcam play for physical Pokémon TCG decks.** You point a phone or webcam down at your playmat, send a friend a link, and play paper Pokémon TCG over live video. Your opponent cuts your deck like at a real table, and coin flips use shared randomness, so neither player picks the result alone.
 
-🔗 **Live prototype:** https://xiledshinobi.github.io/benchside/
+🔗 **Live prototype:** https://xiledshinobi.github.io/benchside-test/
 
 > ⚠️ This is an early prototype. It's for adults (18+) playing with people they know. There are no accounts or moderation yet, so matching with strangers is turned off.
 
